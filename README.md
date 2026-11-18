@@ -4,17 +4,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/sujie) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-速界（SuJie）主打 IEPL 机场订阅，常见叫法包括“SuJie VPN”“速界梯子”和“速界机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算与用量筛选方案，再核对本地线路表现。
-
 > [!NOTE]
 > **30 秒看懂速界**
 >
-> - **最低门槛**：单月试用 ¥15，50GB/月；年付体验包 ¥90，折合 ¥7.5/月。
-> - **核心特点**：页面将端到端 IEPL、原生 IP 节点和多平台客户端兼容列为主要特点。
-> - **优惠与场景**：新客首次体验可用 8 折码，另有老顾客充值 8 折码；适合继续核对流媒体、AI 与日常连接需求。
+> [访问官网](https://eoht.net/serve/airport/sujie) · [查看套餐与优惠](#sujie-vpn-plans) · [查看高峰测试图](#sujie-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠](#sujie-vpn-plans) · [查看高峰测试图](#sujie-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：单月试用 ¥15、50GB/月；年付体验包 ¥90，同为 50GB/月，需一次支付全年费用。
+> - **线路与使用**：页面主打端到端 IEPL、原生 IP 节点，订阅可导入兼容客户端；流媒体、AI 与日常连接表现可结合本地网络核对。
+> - **优惠条件**：新客首次体验与老顾客充值分别有 8 折码，须按购买或充值场景使用对应优惠码，并在结算时确认折扣与实付金额。
 >
+
+速界（SuJie）主打 IEPL 机场订阅，常见叫法包括“SuJie VPN”“速界梯子”和“速界机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算与用量筛选方案，再核对本地线路表现。
 
 <a id="sujie-official-website"></a>
 
