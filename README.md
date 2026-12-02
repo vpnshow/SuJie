@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂速界**
 >
-> [访问官网](https://eoht.net/serve/airport/sujie) · [查看套餐与优惠](#sujie-vpn-plans) · [查看高峰测试图](#sujie-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/sujie" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sujie-vpn-plans) · [查看高峰测试图](#sujie-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：单月试用 ¥15、50GB/月；年付体验包 ¥90，同为 50GB/月，需一次支付全年费用。
 > - **线路与使用**：页面主打端到端 IEPL、原生 IP 节点，订阅可导入兼容客户端；流媒体、AI 与日常连接表现可结合本地网络核对。
