@@ -1,6 +1,6 @@
 <a id="sujie-vpn-review"></a>
 
-# 速界(SuJie)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 速界机场（SuJie）VPN评测：官网入口、单月试用与 IEPL 套餐
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/sujie) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,12 @@
 >
 > <a href="https://eoht.net/serve/airport/sujie" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sujie-vpn-plans) · [查看高峰测试图](#sujie-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：单月试用 ¥15、50GB/月；年付体验包 ¥90，同为 50GB/月，需一次支付全年费用。
+> - **入门方案**：单月试用 ¥15、50GB/月；常规极速版 ¥25/月、120GB/月；年付体验包 ¥90/年、50GB/月。
 > - **线路与使用**：页面主打端到端 IEPL、原生 IP 节点，订阅可导入兼容客户端；流媒体、AI 与日常连接表现可结合本地网络核对。
-> - **优惠条件**：新客首次体验与老顾客充值分别有 8 折码，须按购买或充值场景使用对应优惠码，并在结算时确认折扣与实付金额。
+> - **优惠条件**：新客首次购买用 `sujie888` 享 8 折，适用年付套餐按年付标价再打 8 折。老客充值用 `xf888` 享 8 折。
 >
 
-速界（SuJie）主打 IEPL 机场订阅，常见叫法包括“SuJie VPN”“速界梯子”和“速界机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算与用量筛选方案，再核对本地线路表现。
+速界（SuJie）提供端到端 IEPL 线路。50GB 可选单月试用或一次付清全年的体验包；用量更高时，常规套餐可选 120GB 至 1000GB/月。
 
 <a id="sujie-official-website"></a>
 
@@ -34,7 +34,7 @@
 
 - 页面列出的原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等流媒体；
 - 页面列出的 AI 与内容服务包括 **ChatGPT、Copilot、Gemini、TikTok**；
-- 支持 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket** 等客户端；
+- 订阅兼容 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**。拿到地址后，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 节点覆盖香港、台湾、日本、新加坡、美国、英国及其他页面所列地区。
 
 <a id="sujie-vpn-plans"></a>
@@ -45,7 +45,7 @@
 >
 > - **新客首次体验 8 折优惠码**：`sujie888`
 > - **老顾客充值 8 折优惠码**：`xf888`，充值时输入并核对实际优惠。
-> - **使用方法**：新客购买套餐、老顾客充值时分别输入对应优惠码并确认折扣生效；下表保留套餐标价，最终实付金额以结算页为准。
+> - **使用方法**：新客购买适用年付套餐，在表列年付价上使用 `sujie888` 再打 8 折。老顾客在充值页输入 `xf888`，核对实付及到账金额。
 > - **新手建议**：短期体验选**单月试用15元**，轻度使用选**极速版**，日常流媒体与 AI 工具推荐**超速版 / 光速版**。
 >
 
@@ -99,7 +99,7 @@
 
 端到端 IEPL 是页面列出的线路说明，不等于所有地区和时段体验一致。可结合[专线线路说明](https://eoht.net/serve/routes/dedicated-line)与[线路类型判断方法](https://eoht.net/serve/routes/determine-line-type)，用自己的运营商在晚高峰验证延迟、丢包和持续速度。
 
-还可比较同样列有 IEPL 线路的[二猫云](https://eoht.net/serve/airport/2mao)和[闪跃](https://eoht.net/serve/airport/flashleap)，并查看[流媒体指南](https://eoht.net/streaming/summary)、[AI 指南](https://eoht.net/ai/summary)及[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较同样列有 IEPL 线路的[二猫云](https://eoht.net/serve/airport/2mao)和[闪跃](https://eoht.net/serve/airport/flashleap)，并查看[流媒体指南](https://eoht.net/streaming/summary)及[AI 指南](https://eoht.net/ai/summary)。
 
 [立即购买速界套餐](https://eoht.net/serve/airport/sujie)
 
